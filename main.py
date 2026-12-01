@@ -10,9 +10,22 @@ from fastapi.responses import JSONResponse
 import os
 import hmac
 from dotenv import load_dotenv
+from contextlib import asynccontextmanager
+from database import create_db_tables, engine
 
-app = FastAPI()
+@asynccontextmanager
+async def lifespan(app: FastAPI):
 
+    # Create database tables when application starts
+    await create_db_tables()
+
+    yield
+
+    # Close database connections when application shuts down
+    await engine.dispose()
+
+
+app = FastAPI(lifespan=lifespan)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 templates = Jinja2Templates(directory="templates")

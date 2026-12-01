@@ -5,7 +5,7 @@ router = APIRouter()
 
 templates = Jinja2Templates(directory="templates")
 
-router.get("/login")
+@router.get("/login")
 async def home(request: Request):
     return templates.TemplateResponse(
         request=request,

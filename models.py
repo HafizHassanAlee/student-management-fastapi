@@ -1,19 +1,14 @@
-from pydantic import BaseModel, Field
+from sqlalchemy import String, Integer, Float
+from sqlalchemy.orm import Mapped, mapped_column
 
+from database import Base
 
-class Student(BaseModel):
-    name:str
-    age:int
-    roll_no:int
-    department:str
-    email:str
+class Student(Base):
+    __tablename__ = "students"
 
-class Product(BaseModel):
-
-    name: str = Field(min_length=3, max_length=50)
-
-    price: int = Field(gt=0)
-
-    quantity: int = Field(gt=0)
-
-    discount: int = Field(ge=0, lt=100)
+    id : Mapped[int] = mapped_column(primary_key=True)
+    name : Mapped[str] = mapped_column(String(100))
+    age : Mapped[int] = mapped_column(nullable=False)
+    email : Mapped[str] = mapped_column(String(150),unique=True)
+    city : Mapped[str] = mapped_column(String(100))
+    gpa : Mapped[float] = mapped_column(nullable=False) 

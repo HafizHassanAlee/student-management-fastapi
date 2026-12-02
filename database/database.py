@@ -1,5 +1,5 @@
-from sqlalchemy import sqlalchemy
-from sqlalchemy.orm import create_engine, sessionmaker, DeclarativeBase
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker, DeclarativeBase
 from dotenv import load_dotenv
 
 import os
@@ -7,13 +7,13 @@ load_dotenv()
 
 DATABASE_URL=os.getenv("DATABASE_URL")
 
-engine = create_engine(DATABASE_URL)
+engine = create_engine(DATABASE_URL,echo=True)
 
-Sessionlocal = sessionmaker(
+SessionLocal = sessionmaker(
     bind=engine,
     autoflush=False,
     autocommit=False,
 )
 
-
-Base = DeclarativeBase()
+class Base(DeclarativeBase):
+    pass

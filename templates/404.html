@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | Student Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #101c36, #233e65);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1050px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+        }
+
+        .left {
+            background: linear-gradient(145deg, #17365d, #10233e);
+            color: white;
+            padding: 65px 45px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .logo {
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .left h1 {
+            font-size: 34px;
+            margin-bottom: 18px;
+            line-height: 1.3;
+        }
+
+        .left p {
+            color: #c6d3e5;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .right {
+            padding: 55px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .error-code {
+            font-size: 90px;
+            font-weight: 700;
+            line-height: 1;
+            color: #1c3d67;
+            margin-bottom: 14px;
+        }
+
+        .right h2 {
+            color: #172d4c;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #78869a;
+            margin-bottom: 35px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .portal {
+            border: 1px solid #e1e7ef;
+            padding: 24px;
+            border-radius: 13px;
+            margin-bottom: 20px;
+            transition: 0.3s;
+        }
+
+        .portal:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(20,50,90,0.1);
+            border-color: #315b91;
+        }
+
+        .portal h3 {
+            color: #1c3557;
+            margin-bottom: 9px;
+            font-size: 18px;
+        }
+
+        .portal p {
+            color: #7b8797;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .portal a {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            background: #1c3d67;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .portal a:hover {
+            background: #315d91;
+        }
+
+        .portal a:focus-visible {
+            outline: 3px solid #315b91;
+            outline-offset: 2px;
+        }
+
+        .footer {
+            text-align: center;
+            color: #9aa5b4;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+
+        @media(max-width: 750px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .left {
+                padding: 40px 30px;
+            }
+
+            .left h1 {
+                font-size: 27px;
+            }
+
+            .right {
+                padding: 35px 25px;
+            }
+
+            .error-code {
+                font-size: 70px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left">
+            <div class="logo">🎓</div>
+
+            <h1>Student Management System</h1>
+
+            <p>
+                Welcome to your academic portal.
+                A smarter way to manage student information,
+                academic records and educational progress.
+            </p>
+        </div>
+
+        <div class="right">
+
+            <div class="error-code">404</div>
+
+            <h2>Page Not Found</h2>
+
+            <p class="subtitle">
+                The page you requested does not exist or may have been moved.
+                Check the address, or head back to the home page.
+            </p>
+
+            <div class="portal">
+                <h3>🏠 Back to Home</h3>
+
+                <p>
+                    Return to the home page and choose
+                    your student or admin portal.
+                </p>
+
+                <a href="/">Go back home →</a>
+            </div>
+
+            <div class="footer">
+                © 2026 Student Management System.
+                All rights reserved.
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
